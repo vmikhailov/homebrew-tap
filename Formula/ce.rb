@@ -1,26 +1,26 @@
 class Ce < Formula
   desc "Codebase intelligence CLI and knowledge graph engine"
   homepage "https://github.com/vmikhailov/code-explorer"
-  version "2.3.0"
+  version "2.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.3.0/ce-osx-arm64.tar.gz"
-      sha256 "bc7f31133c777faf61131342d6a6368907f8dbce78f5a2e5020ebe90972aaf6e"
+      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.3.1/ce-osx-arm64.tar.gz"
+      sha256 "3bd5593f38ed906c567ef28cd08f1ce52320098c9763f3aacc9b75f0a65e12f3"
     else
-      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.3.0/ce-osx-x64.tar.gz"
-      sha256 "2270a34f843f1f0d270204ac09d5b10342ff407938e4fc66630260fff9c7aabe"
+      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.3.1/ce-osx-x64.tar.gz"
+      sha256 "5f6041aa3f82586732bfb3c6a12e1d940c0dce02ccf7310b16cc2e23ff1d85b3"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.3.0/ce-linux-arm64.tar.gz"
-      sha256 "757f6bba85bafd85161818770d3647b86aa1d6494a609055f633269532b57987"
+      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.3.1/ce-linux-arm64.tar.gz"
+      sha256 "f3b3a4cdf000806605d5c6784b0a32cc8d07d671f0ee210653ca6d0511dadc7a"
     else
-      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.3.0/ce-linux-x64.tar.gz"
-      sha256 "0b481a439e1e83c77f8b6c59b3221452de1770efc19146b7872319cc7bb48f05"
+      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.3.1/ce-linux-x64.tar.gz"
+      sha256 "e29e9ce9105ce93e1819030527c248499a56b4ca5d8dfaa4e87a9853e1610c55"
     end
   end
 
