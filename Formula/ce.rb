@@ -1,26 +1,26 @@
 class Ce < Formula
   desc "See your architecture and control it deterministically — local code graph CLI and MCP server"
   homepage "https://code-explorer.app"
-  version "2.4.0"
+  version "2.4.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.4.0/ce-osx-arm64.tar.gz"
-      sha256 "aa92d985ba29b450a83d3bb5683245d05fdee95348f289080296d4e6c6a03f41"
+      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.4.1/ce-osx-arm64.tar.gz"
+      sha256 "647f945170ded7fff8ef947fc088c394609d8c38601cae8446d9b4169a3b7fc7"
     else
-      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.4.0/ce-osx-x64.tar.gz"
-      sha256 "0799ffb27dc133801a2382718db89ab8e15eb35067a33dcde1366ebe23aca3ee"
+      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.4.1/ce-osx-x64.tar.gz"
+      sha256 "a800e5fba1fc7c1ee9c315420bdfcb3194e75bde095b310c53d1dd0b862900a7"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.4.0/ce-linux-arm64.tar.gz"
-      sha256 "8b1d2bd01f211985406645f5aba96ce08484493e55cae8b2f4dc1781b51cab3b"
+      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.4.1/ce-linux-arm64.tar.gz"
+      sha256 "2d4005127632f86a6cbdb1e9b7514ad57202cb90174c30fb22d920d96ba0706c"
     else
-      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.4.0/ce-linux-x64.tar.gz"
-      sha256 "1cf4943a4c1fd5b79a9d1e144a0b6ab97d4b9e04aa213e6de4b44daeb20b8ead"
+      url "https://github.com/vmikhailov/code-explorer/releases/download/v2.4.1/ce-linux-x64.tar.gz"
+      sha256 "7ef1e2a54e9b0232b1ba4afb1e4f6e2390c7527d94f7dd2e6cf6a11f4ab8ab10"
     end
   end
 
